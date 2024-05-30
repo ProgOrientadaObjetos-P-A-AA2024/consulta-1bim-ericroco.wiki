@@ -4,18 +4,18 @@ Una lista es una colección ordenada de elementos que pueden ser de diferentes t
 # Lista vacía
 lista_vacia = []
 
-# Lista con elementos
+#Lista con elementos
 lista = [1, 2, 3, 4, 5]
 
-# Lista con diferentes tipos de datos
+#Lista con diferentes tipos de datos
 lista_mixta = [1, "Hola", 3.14, True]
 Los elementos de una lista se acceden usando índices. Los índices en Python comienzan en 0.
 lista = [10, 20, 30, 40, 50]
 
-# Acceder al primer elemento
+#Acceder al primer elemento
 print(lista[0])  # Output: 10
 
-# Acceder al último elemento
+#Acceder al último elemento
 print(lista[-1])  # Output: 50
 Puedes cambiar el valor de un elemento de la lista asignando un nuevo valor a un índice específico.
 ## Metodos
