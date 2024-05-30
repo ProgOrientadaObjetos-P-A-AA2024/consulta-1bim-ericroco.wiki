@@ -1,7 +1,7 @@
 ## Listas
 Una lista es una colección ordenada de elementos que pueden ser de diferentes tipos (enteros, cadenas, flotantes, otras listas, etc.). Las listas en Python son dinámicas, lo que significa que pueden cambiar de tamaño (añadir o eliminar elementos) y su contenido puede modificarse.Puedes crear una lista usando corchetes [] o la función list().
 ### Ejemplo
-# Lista vacía
+#Lista vacía
 lista_vacia = []
 
 #Lista con elementos
